@@ -1,1 +1,3 @@
-Welcome to the Sendi wiki!
+# Home details
+
+
